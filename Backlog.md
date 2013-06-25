@@ -5,3 +5,4 @@
 * Replace Freemarker with Mustache
 * Inject Dao's into resources with Guice
 * Replace FakeContactDao with JDBC implementation
+* Add performance tests
