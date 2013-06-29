@@ -1,5 +1,4 @@
-* Add standalone Jetty runner
-* Start and stop server in integration test lifecycle
+* Add standalone Jetty runner?
 * Maximise WebDriver scope to speed up integration tests
 * Reconcile JerseyTests with integration tests
 * Add driver tests
