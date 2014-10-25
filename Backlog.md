@@ -10,6 +10,7 @@
 
 ### Tests
 
+* Add contact view delete button AT
 * Add performance tests
 
 ### Documentation
