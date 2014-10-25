@@ -6,6 +6,7 @@
 
 * Add standalone Jetty runner
 * Replace FakeContactDao with JDBC implementation
+* Replace hardcoded URLs in views with resource links
 
 ### Tests
 
