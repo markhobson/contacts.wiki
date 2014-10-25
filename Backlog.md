@@ -1,7 +1,16 @@
-* Add standalone Jetty runner?
-* Maximise WebDriver scope to speed up integration tests
-* Reconcile JerseyTests with integration tests
+### Driver
+
 * Add driver tests
+
+### Server
+
+* Add standalone Jetty runner
 * Replace FakeContactDao with JDBC implementation
+
+### Tests
+
 * Add performance tests
-* Document architecture
+
+### Documentation
+
+* Architecture
