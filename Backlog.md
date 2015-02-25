@@ -1,3 +1,7 @@
+### Model
+
+* Duplicate model in driver and server to decouple API and implementation models
+
 ### Driver
 
 * Add driver tests
